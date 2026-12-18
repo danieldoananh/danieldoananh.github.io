@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Doan | Portfolio</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // Paths missing the /portfolio/ prefix (e.g. /web-design/) are sent to
+    // the same path under /portfolio/. Paths already under /portfolio/ are
+    // left alone so a missing page there can never cause a redirect loop.
+    (function () {
+      var p = location.pathname;
+      if (!/^\/portfolio(\/|$)/.test(p)) {
+        location.replace('/portfolio' + (p.charAt(0) === '/' ? p : '/' + p) + location.search + location.hash);
+      }
+    })();
+  </script>
+  <style>
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fff;color:#0F2540;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px;text-align:center}
+    a{color:#0E9AA7;font-weight:600}
+  </style>
+</head>
+<body>
+  <p>This page couldn't be found.<br><a href="/portfolio/">Go to Daniel Doan's portfolio</a></p>
+</body>
+</html>
